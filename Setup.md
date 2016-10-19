@@ -60,3 +60,41 @@ dependencies {
     ...
 }
 ```
+
+## Permissions
+
+The Shout to Me SDK requests the following permissions in the manifest:
+
+```xml
+<uses-permission android:name="android.permission.INTERNET" />
+<uses-permission android:name="android.permission.RECORD_AUDIO" />
+<uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+<uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+```
+
+Beginning with API level 23 (6.0), [Android requires that certain permissions be requested at run time](https://developer.android.com/training/permissions/requesting.html). The Shout to Me SDK uses two permissions that fall into this category:
+
+1. Mic/Record Audio (Required)
+2. Location (Optional)
+
+### Record Audio
+Being that Shout to Me is an audio-based platform, this permission is considered required. Launching the recording overlay without the permission will result in a failure response indicating that the record audio permission is denied. Here is an example of one way to check for this permission and requesting it if not granted:
+
+```java
+if (ContextCompat.checkSelfPermission(this, Manifest.permission.RECORD_AUDIO) != PackageManager.PERMISSION_GRANTED) {
+    // User has not granted access to record audio.  Ask the user for permission now.
+    ActivityCompat.requestPermissions(this, new String[] { Manifest.permission.RECORD_AUDIO }, 0);
+}
+```
+
+### Location
+Use of location functionality is optional in the Shout to Me platform. However, if location permission is enabled, the coordinates (lat/lon) of the person shouting are included with the Shout creation request and broadcasters will be able to see the location of the user.
+
+```java
+if (ContextCompat.checkSelfPermission(this, Manifest.permission.ACCESS_COARSE_LOCATION) != PackageManager.PERMISSION_GRANTED
+        || ContextCompat.checkSelfPermission(this, Manifest.permission.ACCESS_FINE_LOCATION) != PackageManager.PERMISSION_GRANTED) {
+    ActivityCompat.requestPermissions(this, new String[] { Manifest.permission.ACCESS_COARSE_LOCATION, Manifest.permission.ACCESS_FINE_LOCATION }, 0);
+}
+```
+
+If the user rejects the permission request, there is a way to explain the rationale for the request. This is beyond the scope of this document. More information can be found in the [Android - Request Permissions documentation](https://developer.android.com/training/permissions/requesting.html#perm-request).
