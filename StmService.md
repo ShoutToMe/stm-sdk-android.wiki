@@ -1,0 +1,1 @@
+StmService is the primary class in the Shout to Me SDK for Android.  It inherits from the Android Service class.
