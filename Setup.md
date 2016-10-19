@@ -37,3 +37,26 @@ if (val != ConnectionResult.SUCCESS) {
     gpsErrorDialog.show();
 }
 ``` 
+
+### Volley
+The Shout to Me SDK utilizes Volley to optimize asynchronous communication with the API service. For more information about volley, see the [Android Volley documentation](https://developer.android.com/training/volley/index.html).  Add the following to your gradle file in the dependencies section to incorporate Volley.
+
+```gradle
+dependencies {
+    ...
+    compile 'com.android.volley:volley:1.0.+'
+    ...
+}
+```
+
+### Amazon Web Services
+The Shout to Me SDK utilizes AWS to send push notifications to mobile devices. For more information about the Amazon Android AWS SDK, see the [Amazon mobile SDK documentation](https://aws.amazon.com/mobile/sdk/).   Add the following to your gradle file in the dependencies section to incorporate the Amazon AWS SDK.
+
+```gradle
+dependencies {
+    ...
+    compile 'com.amazonaws:aws-android-sdk-core:2.2.+'
+    compile 'com.amazonaws:aws-android-sdk-sns:2.2.+'
+    ...
+}
+```
