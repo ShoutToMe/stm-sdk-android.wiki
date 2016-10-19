@@ -1,2 +1,2 @@
 ## Shout to Me SDK for Android
-### Social, multimedia, location-aware audience engagement platform
+### Add social, multimedia, location-aware audience engagement tools to your app.
