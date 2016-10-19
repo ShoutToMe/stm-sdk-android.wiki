@@ -5,7 +5,7 @@
 - [[Home]]
 - [[Getting Started]]
     - [[SDK Setup]]
-    - Sample App
+    - [[Sample App]]
 - StmService
 - Recording Overlay
 - Notifications
