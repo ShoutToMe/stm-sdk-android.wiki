@@ -4,7 +4,7 @@
 **Docs**
 - [[Home]]
 - [[Getting Started]]
-    - [[SDK Setup]]
+    - [[Setup]]
     - [[Sample App]]
 - [[StmService]]
 - [[Recording Overlay]]
