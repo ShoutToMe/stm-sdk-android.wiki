@@ -6,7 +6,7 @@
 - [[Getting Started]]
     - [[SDK Setup]]
     - Sample App
-- Service
+- StmService
 - Recording Overlay
 - Notifications
 - Reference
