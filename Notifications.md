@@ -1,0 +1,1 @@
+The Shout to Me platform allows you to enable your app users to receive notifications sent from the Broadcaster App.
