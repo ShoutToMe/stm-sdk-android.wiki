@@ -4,7 +4,7 @@
 **Docs**
 - [[Home]]
 - [[Getting Started]]
-    - Setup
+    - SDK Setup
     - Sample App
 - Service
 - Recording Overlay
