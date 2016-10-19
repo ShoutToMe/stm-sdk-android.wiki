@@ -2,4 +2,4 @@
 
 **Docs**
 - [[Home]]
-- [[Getting started]]
+- [[Getting Started]]
