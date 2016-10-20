@@ -13,6 +13,33 @@ The following describes how to set up your Android project to use the Shout to M
 3. Select **Import .JAR/.AAR Package** then click **Next**
 4. Enter the location of the **shout-to-me-sdk-release.aar** file that you downloaded in Step 1. and then click **Finish**
 
+## Client Access Token and Channel ID
+After you receive the client access token and channel ID from Shout to Me, add the following &lt;service&gt; element to the &lt;application&gt; element in your AndroidManifest.xml:
+
+```xml
+<application>
+    ...
+    <service
+        android:name="me.shoutto.sdk.StmService"
+        android:exported="false">
+        <meta-data
+            android:name="me.shoutto.sdk.CLIENT_TOKEN"
+            android:value="@string/client_token" />
+        <meta-data
+            android:name="me.shoutto.sdk.CHANNEL_ID"
+            android:value="@string/channel_id" />
+    </service>
+    ...
+</application>
+```
+
+Be sure to place the appropriate client token and channel ID values into your strings.xml file.
+
+```xml
+<string name="client_token">[Your client token]</string>
+<string name="channel_id">[Your channel ID]</string>
+```
+
 ## Dependencies
 The Shout to Me Android SDK has the following dependencies:
 
